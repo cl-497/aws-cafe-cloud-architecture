@@ -10,20 +10,20 @@ As the lead Cloud Consultant at Gelos Enterprise, I designed a highly available,
 
 ## The Business Challenge
 
-**Outdated Infrastructure  
-**Business functions (sales, inventory, payroll) relied on a single local computer and an external hard drive, creating a single point of failure.
+**Outdated Infrastructure**
+Business functions (sales, inventory, payroll) relied on a single local computer and an external hard drive, creating a single point of failure.
 
-**No Online Presence  
-**The café needed a dynamic website to allow customers to order online for pickup.
+**No Online Presence**
+The café needed a dynamic website to allow customers to order online for pickup.
 
-**Security & Isolation  
-**The new web servers and customer database had to be strictly isolated from the public internet.
+**Security & Isolation**
+The new web servers and customer database had to be strictly isolated from the public internet.
 
-**Strict Recovery Objectives  
-**The business required a Recovery Time Objective (RTO) of 1–2 hours for the website and a Recovery Point Objective (RPO) of ≤1 hour for website data, and ≤24 hours for daily CSV backups.
+**Strict Recovery Objectives**
+The business required a Recovery Time Objective (RTO) of 1–2 hours for the website and a Recovery Point Objective (RPO) of ≤1 hour for website data, and ≤24 hours for daily CSV backups.
 
-**Budget Constraints  
-**As a small business, the solution had to remain cost-effective and utilise pay-as-you-go pricing.
+**Budget Constraints**
+As a small business, the solution had to remain cost-effective and utilise pay-as-you-go pricing.
 
 ## Proposed AWS Architecture
 
